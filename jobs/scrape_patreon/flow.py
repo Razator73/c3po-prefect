@@ -245,7 +245,7 @@ def download_posts(col_name: str, posts: list[tuple[Path, str]]) -> None:
 @flow(name="scrape-patreon", on_failure=[discord_failure_hook])
 def scrape_patreon() -> None:
     logger = get_run_logger()
-    download_cols = ["Avatar The Last Airbender"]
+    download_cols = ["Dragonball"]
     _clear_profile_caches()
     error_path = Path(os.environ["PATREON_DOWNLOAD_PATH"]) / "error_screenshots"
     error_path.mkdir(exist_ok=True)
