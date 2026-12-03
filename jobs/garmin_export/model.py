@@ -69,6 +69,7 @@ class Activity(Base):
     activity_type_is_hidden = Column(Boolean, nullable=False)
     activity_type_trimmable = Column(Boolean, nullable=False)
     activity_type_restricted = Column(Boolean, nullable=False)
+    activity_type_uses_connected_gps = Column(Boolean, nullable=True)
     event_type_type_id = Column(BIGINT, nullable=False)
     event_type_type_key = Column(String, nullable=False)
     event_type_sort_order = Column(BIGINT, nullable=False)
